@@ -58,13 +58,12 @@ These patterns suggest that governance and control in long-term care are more ce
 
 ---
 
-## Limitations
+## Limitations & Scope
 
-- Ownership data is self-reported and constrained by CMS classification categories.
-- Legal ownership structures may not reflect ultimate beneficial ownership.
-- The analysis does not assess care quality, staffing, or regulatory outcomes.
+This analysis is based on structured extracts retrieved via the CMS Open Data API.  
+While not intended as a complete census of all underlying records at every point in time, the dataset captures the entities and relationships most relevant for identifying **structural governance patterns, concentration, and control dynamics**.
 
-The findings are descriptive and structural, intended to inform further research rather than establish causality.
+The analysis is descriptive and system-level in nature, and does not attempt to infer intent, causality, or regulatory compliance.
 
 ---
 
@@ -85,5 +84,5 @@ The primary analysis is contained in a single Jupyter notebook and can be reprod
 
 ## Author
 
-Ofile Seneo Mfetane  
-Business Intelligence & Data Analytics  
+**Ofile Seneo Mfetane**  
+Business Intelligence & Data Analytics
